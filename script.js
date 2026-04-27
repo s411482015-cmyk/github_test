@@ -36,7 +36,7 @@ const siteData = {
         }
     ],
     experience: [
-        { company: 'Tech Solutions Inc.', role: '高級開發工程師', period: '2022 - 現在', achievements: ['帶領 5 人團隊重構核心產品', '優化資料庫查詢效能'] },
+        { company: 'Tech Solutions Inc.', role: '高級開發工程師', period: '2020 - 現在', achievements: ['帶領 5 人團隊重構核心產品', '優化資料庫查詢效能'] },
         { company: 'Creative Web Studio', role: '全棧工程師', period: '2020 - 2022', achievements: ['開發超過 20 個響應式網站', '導入自動化測試流程'] }
     ],
     contact: {
@@ -128,6 +128,7 @@ function renderContact() {
         <p>LinkedIn: <a href="https://${contact.linkedin}" target="_blank" style="color: #38BDF8;">${contact.linkedin}</a></p>
     `;
 }
+
 function renderCourses() {
     const container = document.getElementById('courses-container');
     siteData.courses.forEach(course => {
